@@ -1,5 +1,5 @@
 # What went well:
-  - Familiarized ourselves with React Native and Realm.
+  - Familiarized ourselves with React Native and a little Realm.
 
 # What to continue:
   - Keeping everyone updated with assigned work. 
