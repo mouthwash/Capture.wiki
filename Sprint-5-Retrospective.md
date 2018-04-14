@@ -1,5 +1,4 @@
 # What went well
- - Progress in class.
  - Motivated each other.
 
 # What to continue
