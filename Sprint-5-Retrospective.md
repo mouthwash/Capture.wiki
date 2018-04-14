@@ -14,4 +14,4 @@
 
 # Removed Features
  - Providing a login service and in turn:
-   * Will no longer providing backup of notes on our realm server.
+   * Will no longer be providing backup of notes on our realm server.
