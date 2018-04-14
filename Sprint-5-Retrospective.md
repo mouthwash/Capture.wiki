@@ -16,6 +16,7 @@
 # What to improve next time
  - Creating the basic before focusing on details.
  - Spend more time on the project
+ - Focus more on DB
 
 # Removed Features
  - Providing a login service and in turn:
