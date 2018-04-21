@@ -16,4 +16,4 @@
 # What to improve next time
 - Git workflow and managing version control among all members.
 - Allocate more time for this project for these last few weeks.
-- Test code for possible bugs
+- Test code for possible bugs.
