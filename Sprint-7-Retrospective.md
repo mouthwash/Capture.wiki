@@ -11,7 +11,7 @@
 # What went wrong
   - Starting to lose devotion.
   - Not as much time spent on the project due to other classes/responsibilities.
-  - Communication was lacking this sprint (due to other commitments).
+  - Commitment was lacking this sprint (due to other commitments).
 
 # What to improve for the next sprint
   - We need a stronger desire to improve the app from what it is now.
