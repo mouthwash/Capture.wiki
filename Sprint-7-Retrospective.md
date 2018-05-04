@@ -13,7 +13,7 @@
 # What went wrong
   - Starting to lose devotion.
   - Not as much time spent on the project due to other classes/responsibilities.
-  - Communication was lacking this sprint (due to other commitments).
+  - Focus was lacking this sprint (due to other commitments).
   - Some group members are not keeping up with the retros
 
 # What to improve for the next sprint
